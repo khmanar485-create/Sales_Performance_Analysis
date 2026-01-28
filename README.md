@@ -1,11 +1,22 @@
 # Sales Performance Analysis
 
-## Project Overview
-This project analyzes sales data for various products over 12-month period. The goal is to extract insights about sales trends, top-performing products, best-selling cities, and peak sales hours. It demonstrates data cleaning, exploratory data analysis (EDA), and visualization using Python and pandas/matplotlib. 
+## Project Overview 
+A data analysis project that explores 12 months of sales data to uncover revenue trends, best-selling products, top-performing cities, and peak sales hours.
+The project demonstrates **data cleaning, exploratory data analysis (EDA), and visualization** using Python.
+
+## Business Problem 
+Companies generate large volumes of sales data but often struggle to transform it into actionable insights.
+This project answers key business questions such as:
+- Which months generate the highest revenue?
+- Which cities and products drive the most sales?
+- At what hours are customers most likely to purchase?
 
 ## Dataset
-The dataset contains 11 columns: 
+- **Records:** 185,000+ sales transactions 
+- **Time period:** 12 months
+- **Source:** Public dataset from Keith Galli
 
+### Main Columns:
 - `Order ID`: Unique identifier for each order
 - `Product`: Name of the product purchased
 - `Quantity Ordered`: Number of units ordered
@@ -17,20 +28,38 @@ The dataset contains 11 columns:
 - `City`: City extracted from the purchase address
 - `Hour`: Hour extracted from the order date
 
-The data was originally sourced from [KeithGalli's GitHub](https://github.com/KeithGalli/Pandas-Data-Science-Tasks).
+## Approach
+- **Cleaned & prepared** raw sales data (handled missing values, corrected data types)
+- **Engineered features** (Month, City, Hour, Total Sales)
+- **Analyzed trends** across time, location, and products
+- **Visualized insights** using high-quality charts for clear interpretation
 
 ## Key Insights
-- **Monthly Sales:** Identifies peak months and seasonality trends.
-- **City Sales:** Highlights the cities generating the most revenue.
-- **Best-Selling Products:** Reveals top products driving sales.
-- **Sales by Hour:** Determines optimal hours for sales and promotions.
+- Identified **peak sales months** and seasonal patterns 
+- Determined **top-performing cities** by revenue
+- Highlighted **best-selling products** and underperforming items
+- Discovered **optimal sales hours**, useful for marketing and promotions
 
-## Technologies Used
-- Python 3
-- pandas for data manipulation
-- matplotlib for data visualization
+These insights simulate how a data analyst supports business decisions related to inventory planning, marketing timing, and regional sales strategy.
+All visual outputs are saved in the `outputs/` folder.
 
+## Project Structure 
+Sales_Performance_Analysis/
+|
+|-- data/ # Raw sales data
+|-- outputs/ # Generated charts and figures 
+|-- sales_analysis.py # Main analysis script
+|-- requirements.txt # Project dependencies
+|-- README.md # Project documentation 
 ## How to Run
 1. Clone the repository:
    ```bash
    git clone https://github.com/khmanar485-create/Sales_Performance_Analysis.git
+
+2. Install dependencies:
+    ```bash
+   pip install -r requirements.txt
+
+3. Run the analysis:
+    ```bash
+   python sales_analysis.py
