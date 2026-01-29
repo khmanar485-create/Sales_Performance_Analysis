@@ -51,6 +51,13 @@ Sales_Performance_Analysis/
 |-- sales_analysis.py # Main analysis script
 |-- requirements.txt # Project dependencies
 |-- README.md # Project documentation 
+
+## Software Engineering Practices
+- Modular Python script with reusable functions
+- Clear project structure separating data, logic, and outputs
+- Version-controlled using Git and GitHub 
+- Reproducible environment using requirements.txt
+
 ## How to Run
 1. Clone the repository:
    ```bash
