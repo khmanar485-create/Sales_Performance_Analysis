@@ -41,8 +41,22 @@ This project answers key business questions such as:
 - Discovered **optimal sales hours**, useful for marketing and promotions
 
 These insights simulate how a data analyst supports business decisions related to inventory planning, marketing timing, and regional sales strategy.
-All visual outputs are saved in the `outputs/` folder.
 
+## Visual Insights
+![Monthly Sales Trend](outputs/monthly_sales.png)
+*Figure 1: December shows the highest sales, peak holiday season*
+![Sales by City](outputs/city_sales.png)
+*Figure 2: San Francisco leads in revenue, top-performing market*
+![Best-Selling Products](outputs/product_sales.png)
+*Figure 3: AAA Batteries (4-pack) is the best-selling product*
+![Peak Sales Hours](outputs/hourly_sales.png)
+*Figure 4: 7:00 PM is the optimal time for promotions*
+
+### Business Recommendations 
+- **Marketing:** Schedule promotions around 7:00 PM for maximum impact.
+- **Inventory:** Stock up on AAA Batteries and prepare for December rush.
+- **Regional Strategy:** Focus resources on San Francisco while exploring growth in other cities.
+  
 ## Project Structure 
 Sales_Performance_Analysis/
 |
